@@ -4,7 +4,7 @@ Microneedling, as the name suggests, involves the use of tiny needles to create 
 
 While both treatments are effective in their own right, they can be combined to create an even more powerful skin transformation. We will delve into the specifics of each procedure, discuss its benefits, and demystify the science behind them. By the end of this article, you'll have a solid understanding of how microneedling and PRP vampire facials can revolutionize your skincare routine.
 
-## Understanding the process: What is Microneedling?
+## Understanding the process: What is [microneedling](https://www.theglamfairies.co.uk/microneedling-dermapen/)
 
 Microneedling, also known as collagen induction therapy, is a minimally invasive skin rejuvenation procedure. It involves the use of a device equipped with fine needles that puncture the skin to create a controlled skin injury. The purpose of these micro-injuries is to stimulate the body's natural wound healing processes, which result in increased collagen and elastin production.
 
@@ -12,7 +12,7 @@ Each puncture site acts as a microchannel that allows topical products to penetr
 
 While the thought of needles puncturing your skin might sound intimidating, rest assured that microneedling is generally well-tolerated. It is performed under topical anaesthesia, and the needle length can be adjusted according to the patient's comfort and specific skin concern.
 
-## Unpacking the PRP Injection: What is a Vampire Facial?
+## Unpacking the PRP Injection: What is a [Vampire facial ](https://www.theglamfairies.co.uk/platelet-rich-plasma-prp-birmingham/)?
 
 The vampire facial, technically known as Platelet-Rich Plasma (PRP) therapy, has gained popularity thanks to its celebrity endorsements. But what exactly does this treatment entail? As the name suggests, it involves the use of your own blood — but don't worry, the procedure is far from gory.
 
